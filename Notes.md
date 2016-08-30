@@ -7,3 +7,7 @@
 ```
 $ rails new mits_api --api -C --database=postgresql
 ```
+
+## XML parsers in Ruby
+- [https://www.ruby-toolbox.com/categories/xml_mapping](https://www.ruby-toolbox.com/categories/xml_mapping)
+- [https://github.com/savonrb/nori/tree/fix-yaml-issue-v1.0](https://github.com/savonrb/nori/tree/fix-yaml-issue-v1.0)
